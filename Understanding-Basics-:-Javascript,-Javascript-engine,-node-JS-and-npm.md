@@ -55,9 +55,16 @@ npm **Node Package Manager** is the package manager for the JavaScript programmi
 **Check if npm is installed or not**: `npm -v`
 
 A lot of node js libraries are published on npm. These libaries can be searched for on http://npmjs.org/. Once you have a package you want to install, it can be installed with a single command-line command.
-`npm install <package-name>` and the specified module will be installed in the current directory under **./node_modules/**. 
+```
+npm install <package-name>
+# or specific version
+npm install <package-name>@<version>
+``` 
+and the specified module will be installed in the current directory under **./node_modules/**. 
 
-Install package globally Use: `npm install <package-name> -g`. This will typically install the program and put a symlink to it in /usr/local/bin/ (on mac). This will then allow you to run the program from the console just like any other CLI tool. 
+Install package globally 
+```npm install <package-name> -g``` 
+This will typically install the program and put a symlink to it in /usr/local/bin/ (on mac). This will then allow you to run the program from the console just like any other CLI tool. 
 
 ## Dependency Management with npm
 All the dependencies are specified in package.json file.<br/>
